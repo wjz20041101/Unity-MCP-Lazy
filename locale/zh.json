@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unity MCP 按需接入",
+    "description": "启动时不连接 Unity、不注册 Unity 工具；agent 调用 unity_mcp_open 时才连接并把 Unity 可见工具收敛到开关，按需开启所需命令，收工用 unity_mcp_close 收回。随包提供 /unity-mcp-tools 命令索引与 install/delete/check/update/update-tools 辅助技能。",
+    "detail": "docs/DETAIL.md"
+  }
+}

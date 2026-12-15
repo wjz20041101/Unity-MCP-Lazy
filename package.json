@@ -1,0 +1,41 @@
+{
+  "name": "dsh-unity-mcp-lazy",
+  "version": "0.2.1",
+  "type": "module",
+  "description": "Unity MCP on demand: no connection and no Unity tool definitions until the agent calls unity_mcp_open; ships the Unity-MCP command catalog and operational helper skills.",
+  "keywords": ["dsh-plugin", "dsh", "unity", "mcp", "unity-editor", "ai-game-developer"],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "skills",
+    "tools",
+    "vendor"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wjz20041101/Unity-MCP-Lazy"
+  },
+  "license": "MIT"
+}

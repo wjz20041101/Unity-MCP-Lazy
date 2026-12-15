@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-15T04:51:08.201Z",
+  "plugin": {
+    "packageId": "com.ivanmurzak.unity.mcp",
+    "version": "2.1.0",
+    "file": "com.ivanmurzak.unity.mcp-2.1.0.tgz",
+    "bytes": 1424034,
+    "sha256": "cfc6cd0f71aecccc9fe909b054d40419ecdc03ecc1f82d16adff3fa9fdbb30e6",
+    "pinnedServerVersion": "9.7.2",
+    "sources": [
+      "https://package.openupm.com/com.ivanmurzak.unity.mcp/-/com.ivanmurzak.unity.mcp-2.1.0.tgz",
+      "https://github.com/IvanMurzak/Unity-MCP/releases/download/2.1.0/com.ivanmurzak.unity.mcp-2.1.0.tgz"
+    ]
+  },
+  "server": {
+    "version": "9.7.2",
+    "rid": "win-x64",
+    "file": "gamedev-mcp-server-win-x64-9.7.2.zip",
+    "bytes": 47430900,
+    "sha256": "cd1637987497898cbc5a21ebd291947ab1b875f5d934105ac3e52ce75042f43c",
+    "sha256sums": "https://github.com/IvanMurzak/GameDev-MCP-Server/releases/download/v9.7.2/SHA256SUMS",
+    "verified": true
+  },
+  "cli": {
+    "npmPackage": "unity-mcp-cli",
+    "expectedVersion": "2.1.0"
+  },
+  "upstreamAtCheck": {
+    "pluginLatest": "2.1.0",
+    "serverLatest": "9.7.2",
+    "cliLatest": "2.1.0"
+  }
+}

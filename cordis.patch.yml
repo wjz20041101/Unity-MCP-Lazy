@@ -1,0 +1,21 @@
+# 只需要改默认值时，在 profile 的 cordis.patch.yml 里用同一个 id 覆盖 config 即可；
+# 不写也可以，这里的值就是默认值。
+- insert:
+    - id: unity-mcp-lazy
+      name: 'dsh-unity-mcp-lazy'
+      config:
+        serverName: Unity
+        url: http://localhost:20000
+        toolLoading: eager
+        startupTimeoutMs: 20000
+        toolCallTimeoutMs: 300000
+        settleTimeoutMs: 30000
+        twinNames: ['UnityMCP']
+        managementTool: tool-set-enabled-state
+        keepVisibleTools: []
+        minimizeOnOpen: true
+        resyncAfterTools: ['tool-set-visibility', 'tool-set-enabled-state']
+        registerCatalogSkill: true
+        registerHelperSkills: true
+        skillModelInvocable: false
+        helperSkillsModelInvocable: true

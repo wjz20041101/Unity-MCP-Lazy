@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unity MCP on demand",
+    "description": "Connects to the Unity Editor MCP server only when the agent calls unity_mcp_open, narrows Unity tool visibility to the switch, lets the agent enable only the commands it needs, and withdraws everything on unity_mcp_close. Ships the /unity-mcp-tools catalog and install/delete/check/update/update-tools helper skills.",
+    "detail": "docs/DETAIL.md"
+  }
+}
